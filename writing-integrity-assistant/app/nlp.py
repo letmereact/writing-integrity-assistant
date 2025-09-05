@@ -1,0 +1,1 @@
+def sents(text: str): return [text]
